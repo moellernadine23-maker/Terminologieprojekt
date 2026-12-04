@@ -1,0 +1,384 @@
+- [Personenrolle im Zulassungs- und Studienprozess]
+  - Bewerber*in [Bewerbergruppe]
+    - dienstleistende*r Studienbewerber*in
+    - Zweitstudienbewerber*in
+    - internationale*r Studienbewerber*in
+  - ordentliche*r Student*in
+  - Bildungsausländer*in
+  - Minderjährige*r
+  - Spitzensportler*in
+  - beruflich Qualifizierte*r
+  - Studieninteressierte*r
+  - EU-/EWR-Staatsangehörige*r
+  - Bildungsinländer*in
+  - Erziehungsberechtigte*r
+  - Wiedereinschreiber*in
+  - Prüfungsausschussvorsitzende*r
+  - Austauschstudierende*r
+  - Gasthörer*in
+  - Zweithörer*in [Umfang der Zweithoerigkeit]
+    - kleine*r Zweithörer*in
+    - große*r Zweithörer*in
+  - Ersthörer*in
+  - Nicht-EU-/EWR-Bewerber*in
+  - vereidigte*r Übersetzer*in
+- [Organisationseinheit und Einrichtung]
+  - Bezirksregierung
+  - Bundessportfachverband
+  - Prüfungsausschuss
+  - Auswahlkommission
+  - BAföG-Amt
+  - Ersthochschule
+  - Studienkolleg
+  - Zulassungsstelle
+  - Universitätskolleg
+  - Fachhochschulkolleg
+- [Nachweis und Dokument]
+  - Zulassungsbescheid
+  - Bewerbungsformular
+  - Hochschulzugangsberechtigung [Art der Hochschulzugangsberechtigung]
+    - Abitur
+    - Fachhochschulreife [Bestandteil der Fachhochschulreife]
+      - schulischer Teil der Fachhochschulreife (Teil von: Fachhochschulreife)
+      - berufspraktischer Teil der Fachhochschulreife (Teil von: Fachhochschulreife)
+    - als gleichwertig anerkannte Vorbildung
+    - deutsche HZB
+    - ausländische Hochschulzugangsberechtigung
+  - berufsqualifizierender Abschluss
+  - vorläufiges Zeugnis
+  - Bewerbungsunterlagen
+  - Berufsausbildung
+  - Bestätigung über die Angehörigkeit zu einem Kader eines Bundesfachverbandes des Deutschen Olympischen Sportbundes
+  - Schulgutachten
+  - fachärztliches Gutachten
+  - Meldebescheinigung
+  - Dienstsiegel
+  - Rückstellungsbescheid
+  - Dienstzeitbescheinigung
+  - Einberufungsbescheid
+  - eidesstattliche Erklärung
+  - Schwerbehindertenausweis
+  - Haushaltsbescheinigung
+  - Aufstiegsfortbildung
+  - Berufserfahrung
+  - fachtreue berufliche Qualifikation
+  - tabellarischer Lebenslauf
+  - Fachoberschulreife
+  - amtlich beglaubigte Kopie
+  - Hochschulabschluss
+  - Ablehnungsbescheid
+  - Einschreibeunterlagen
+  - Modulhandbuch
+  - Notenspiegel
+  - MultiCa
+  - Rückerstattungsformular
+  - Studienbescheinigung
+  - Krankenversicherungsnachweis
+  - Sekundarschulabschluss
+  - Sprachnachweis
+  - Deutsches Sprachdiplom der Kultusministerkonferenz, Stufe 2
+  - Goethe-Zertifikat C2
+  - Österreichisches Sprachdiplom
+  - Motivationsschreiben
+  - APS-Zertifikat
+  - VPD
+- [Status]
+  - Zulassung
+  - Dienst [Art des Dienstes]
+    - Bundesfreiwilligendienst
+    - Wehrdienst
+    - freiwilliger Wehrdienst
+    - Jugendfreiwilligendienst
+    - freiwilliges soziales Jahr
+    - freiwilliges ökologisches Jahr
+    - Europäischer Freiwilligendienst
+    - Internationaler Jugendfreiwilligendienst
+    - Zivildienst
+  - örtliche Nähe
+  - Härtefall
+  - Olympiakader
+  - Perspektivkader
+  - Ergänzungskader
+  - Nachwuchskader
+  - Landeskader
+  - Zugehörigkeit zu einem Kader
+  - Deutschen gleichgestellt
+  - Entwicklungsdienst
+  - Familienphase
+  - bevorzugte Zulassung
+  - Paralympischer Kader
+  - Teamsportkader
+  - Hauptwohnsitz
+  - Spätaussiedlung
+  - Zulassungsangebot
+  - aktive Bewerbung
+  - Einschreibehindernis
+  - Studierendenstatus
+  - Angehörige*r der Hochschule
+- [System, Portal und Zugang]
+  - Bewerbungsportal
+  - Registrierung
+  - Benutzerkonto
+  - Bewerbernummer
+  - Bewerber-ID
+  - BAN
+  - Matrikelnummer
+  - E-Mail-Account
+  - TAN
+  - Zugangsdaten
+  - uni-assist-Bewerbungsnummer
+- [Rechtsgrundlage]
+  - Prüfungsordnung
+- [Gebuehr und Zahlung]
+  - BAföG
+  - Semesterbeitrag
+  - Semesterticket
+  - Verspätungsgebühr
+  - Zweithörer*innenbeitrag
+  - Gasthörer*innengebühr
+  - Servicegebühr
+- [Pruefung und Leistung]
+  - Durchschnittsnote
+  - besondere studiengangbezogene Eignung
+  - gelenktes Jahrespraktikum
+  - Note der Hochschulzugangsberechtigung
+  - Vorpraktikum
+  - Anerkennung
+  - Verfahrensnote
+  - Grad der Qualifikation
+  - Leistungsstand
+  - Studienleistung
+  - Prüfungsergebnis des Erststudiums
+  - Messzahl
+  - grundsätzliche Eignung
+  - Eignungstest
+  - Zugangsprüfung
+  - Deutschkenntnisse
+  - ECTS
+  - Gemeinsamer Europäischer Referenzrahmen für Sprachen
+  - endgültiges Nichtbestehen
+  - Prüfungsleistung
+  - Prüfungsversuch
+  - Anrechnung
+  - Einstufungsprüfung
+  - DSH
+  - TestDaF
+  - telc Deutsch C1 Hochschule
+  - Feststellungsprüfung
+  - NC
+- [Frist und Zeitraum]
+  - Wartezeit
+  - Sommersemester
+  - Wintersemester
+  - Wartesemester
+  - Frist [Gegenstand der Frist]
+    - Ausschlussfrist
+    - Bewerbungsfrist
+    - Antragsfrist
+    - Einschreibefrist
+    - Bearbeitungszeit
+    - Zahlungsfrist
+  - Bewerbungstermin
+  - Bewerbungsschluss
+  - Vorlesungsbeginn
+  - Bewerbungssemester
+  - Bewerbungsphase
+  - Einschreibezeitraum
+  - Koordinierungsphase
+  - Bewerbungszeitraum
+- [Studienstruktur und Studienangebot]
+  - Studienplatz
+  - Studiengang [Art des Studiengangs]
+    - grundständiger Studiengang
+    - zulassungsbeschränkter Studiengang [Art der Zulassungsbeschraenkung]
+      - örtlich zulassungsbeschränkter Studiengang
+    - Masterstudiengang
+    - Bachelorstudiengang [Zulassungsstatus des Bachelorstudiengangs]
+      - zulassungsbeschränkter Bachelorstudiengang
+    - zulassungsfreier Studiengang
+    - auslaufender Studiengang
+    - deutschsprachiger Studiengang
+    - englischsprachiger Studiengang
+  - Zulassungsbeschränkung
+  - zulassungsbeschränkt
+  - Zweitstudium
+  - Praxissemester
+  - zulassungsfrei
+  - Studienangebot
+  - Erststudium
+  - Probestudium
+  - Vorstudium
+  - Fachsemester [Zeitpunkt im Studium]
+    - erstes Fachsemester
+    - höheres Fachsemester
+  - Kapazität
+  - Auffüllgrenze
+  - Studienverlaufsplan
+  - Lehrveranstaltung
+  - Vertiefung
+  - Unterrichtssprache
+  - studienvorbereitender Deutschkurs
+  - Schwerpunktkurs [Fachrichtung des Schwerpunktkurses]
+    - M-Kurs
+    - T-Kurs
+    - W-Kurs
+    - G-Kurs
+    - S-Kurs
+    - TI-Kurs
+    - WW-Kurs
+    - SW-Kurs
+  - Fachbindung
+- [Verfahren und Prozess im Zulassungs- und Einschreibeprozess]
+  - Zulassungsvoraussetzung
+  - Bewerbungsverfahren
+  - Verfahrensergebnis
+  - Studienorientierung
+  - Hochschulwechsel
+  - Zulassungsverfahren
+  - Anerkennung
+  - Rückstellung
+  - Losplatz
+  - einschreiben
+  - Rangliste
+  - Auswahlkriterium [Rangfolge des Auswahlkriteriums]
+    - nachrangiges Auswahlkriterium
+  - Auswahlverfahren [Träger des Auswahlverfahrens]
+    - Auswahlverfahren der Hochschule
+  - Beratungsgespräch
+  - Zugangsvoraussetzung
+  - Ranggruppe
+  - Gründe für das Zweitstudium
+  - besondere berufliche Gründe
+  - sonstige berufliche Gründe
+  - Vergabeverfahren [Art des Nachrueckverfahrens]
+    - Nachrückverfahren
+    - koordiniertes Nachrückverfahren
+  - Ranggleichheit
+  - Verbesserung der Durchschnittsnote
+  - Nachteilsausgleich
+  - Verbesserung der Wartezeit
+  - fachliche Entsprechung
+  - Einschreibevoraussetzung
+  - Eignungsvoraussetzung
+  - Eignungsfeststellungsverfahren
+  - Bewerbungsweg
+  - Prioritätenliste
+  - Studienwunsch
+  - Priorisierung
+  - Koordinierungsregel
+  - Losverfahren
+  - Studiengangswechsel
+  - zurückmelden
+  - Einstufung
+  - Antrag auf vorläufige Anerkennung bereits erbrachter Prüfungsleistungen
+  - Rückmeldung
+  - Rücktritt von der Einschreibung
+  - Exmatrikulation
+- [Quote im Vergabeverfahren]
+  - Sonderquote
+  - Bestenquote
+  - AdH-Quote
+  - Hauptquote
+  - Minderjährigenquote
+  - Quote Spitzensportler
+  - Härtefallquote
+- Bewerbung
+  - Online-Bewerbung
+  - Sonderantrag [Gegenstand des Sonderantrags]
+    - Antrag auf bevorzugte Zulassung
+    - Härtefallantrag
+    - Antrag auf Nachteilsausgleich
+    - Antrag auf Zulassung in der Quote für Minderjährige
+- Einschreibung
+  - Online-Immatrikulation
+  - Wiedereinschreibung
+- Studienplatzvergabe
+
+Individualbegriffe:
+  S01-018 Schnuppersemester
+  S02-001 Referat für Internationale Angelegenheiten
+  S02-002 Zentrale Studienberatung
+  S02-017 Praktikums-Ausbildungsordnung
+  S03-001 VergabeVO NRW
+  S03-002 Auswahl- und Zulassungssatzung
+  S03-023 Dialogorientiertes Serviceverfahren
+  S03-025 hochschulstart.de
+  S04-001 Amtliche Mitteilung
+  S04-002 Hochschulgesetz NRW
+  S04-003 HZG
+  S04-004 StudienplatzVVO NRW
+  S04-005 Stiftung für Hochschulzulassung
+  S04-011 uni-assist
+  S04-025 Studierenden- und Prüfungsservice
+  S04-026 Berufsbildungshochschulzugangsverordnung NRW
+  S06-004 CaMS
+  S07-012 BAföG
+  S07-017 Studienbüro
+  S08-013 Bewerbungsantragsübersicht
+  S08-014 Antrag zurückziehen und bearbeiten
+  S15-007 IHK FOSA
+  S17-001 Antrag auf Zulassung zur Zugangsprüfung
+  S19-002 Bibliotheks- und Informationswissenschaft
+  S19-004 Studienbewerbungsservice
+  S20-004 Antragsfachstatus
+  S21-016 Studienplatzbörse
+  S21-017 Posteingang
+  S24-002 PSSO
+  S25-003 Campus IT
+  S25-004 campusID
+  S26-005 Allgemeiner Studierendenausschuss
+  S28-004 Bauingenieurwesen
+  S28-010 Antrag auf Zulassung als Gasthörer*in
+  S28-011 Hochschulgebührengesetz
+  S29-002 Einschreibeordnung
+  S29-003 Satzung zur Erhebung von Hochschulabgaben an der TH Köln
+  S31-001 Team International Degree-Seeking Students
+  S32-001 Anabin-Datenbank
+  S33-001 Rahmenordnung über deutsche Sprachprüfungen für das deutschsprachige Studium an deutschen Hochschulen
+  S33-003 Hochschulrektorenkonferenz
+  S33-008 Kultusministerkonferenz
+  S33-011 Sprachlernzentrum
+  S35-001 My Assist
+  S35-008 Standard-Verfahren
+  S36-013 Angewandte Chemie
+  S36-014 Architektur
+  S36-015 Betriebswirtschaftslehre
+  S36-016 Bibliothek und digitale Kommunikation
+  S36-017 Code & Context
+  S36-018 Data and Information Science
+  S36-019 Digital Games
+  S36-020 Elektrotechnik (Campus Gummersbach)
+  S36-021 Elektrotechnik und Informationstechnik
+  S36-022 Energie- und Gebäudetechnik
+  S36-023 Erneuerbare Energien
+  S36-024 Fahrzeugentwicklung
+  S36-025 Film
+  S36-026 Finance and Capital Markets
+  S36-027 Informatik
+  S36-028 Informatik und Systems-Engineering
+  S36-029 Integrated Design
+  S36-030 International Business
+  S36-031 IT-Management (Informatik)
+  S36-032 Kindheitspädagogik und Familienbildung
+  S36-033 Konservierung und Restaurierung von Kunst und Kulturgut
+  S36-034 Maschinenbau (Campus Deutz)
+  S36-035 Maschinenbau (Campus Gummersbach)
+  S36-036 Maschinenbau – Product Engineering and Context
+  S36-037 Medieninformatik
+  S36-038 Medientechnologie
+  S36-039 Mehrsprachige Kommunikation
+  S36-040 Online-Redaktion
+  S36-041 Pharmazeutische Chemie
+  S36-042 Produktion und Logistik (Wirtschaftsingenieurwesen)
+  S36-043 Raumentwicklung und Infrastruktursysteme
+  S36-044 Rettungsingenieurwesen
+  S36-045 Risk and Insurance
+  S36-046 Soziale Arbeit
+  S36-047 Supply Chain and Operations Management
+  S36-048 Wirtschaftsinformatik
+  S36-049 Wirtschaftsinformatik (Verbundstudiengang)
+  S36-050 Wirtschaftsingenieurwesen (Campus Gummersbach)
+  S36-051 Wirtschaftsrecht
+
+Isolierte Begriffe:
+  keine
